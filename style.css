@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+body{
+    background: #19a1c7;
+}
+
+.profile{
+
+    height: 250px;
+    width: 250px;
+    background: url("https://scontent.fjsr11-1.fna.fbcdn.net/v/t39.30808-1/592919716_829365663037480_7611969751349689590_n.jpg?stp=c0.360.1365.1365a_dst-jpg_s200x200_tt6&_nc_cat=103&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeGivOyB8l2uwTweANuaUEObZZ7KqibN7vNlnsqqJs3u8x71LRxK-pWmbvJsl36s4yb3K994lBLQwT2siG0zdkHO&_nc_ohc=MOmjAJkWXqUQ7kNvwETyKfR&_nc_oc=AdliAa9_nLjvd2v2LUUJfwxMc3j8Tu95iHSjv7xxw0P9dtiP-PzSSfiPoCR9Yk0NqTw&_nc_zt=24&_nc_ht=scontent.fjsr11-1.fna&_nc_gid=V18mPgUTz6dJXFYk0lMLwQ&oh=00_AfnpYVs1fa7XcK_-mD_X0j6-UQuyDbE-ut2t1piQQSqTnA&oe=693DB516");
+    border-radius:50% ;
+    border: 2px solid white;
+    margin: 20px auto;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    transition: all linear 0.3s;
+}
+
+.profile:hover{
+    transition: all linear 0.3s;
+    box-shadow: 9px 10px 21px -5px rgba(115,113,113,0.75);
+    transform: rotate(5deg);
+}
+
+h1{
+    text-align: center;
+    color: #ffff;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.btn{
+    width: 180px;
+    height: 50px;
+    background-color: #fff;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 4px;
+    margin-top: 20px;
+    transition: all linear 0.2s;
+}
+
+.btn:hover{
+    transform: scale(1.2);
+    transition: all linear 0.2s;
+}
+
+
+a{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: medium;
+    color: #21161e;
+    font-weight: 500;
+}
+
+p{
+    text-align: center;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 400;
+}
